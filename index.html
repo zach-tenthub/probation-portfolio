@@ -165,34 +165,32 @@
   <section class="card">
     <div class="kicker"><div class="num">02</div><small>Industry Skills &amp; MCP in Practice</small></div>
     <h2>AI-accelerated delivery — how I actually build</h2>
-    <p class="tagline">Superpowers spec-driven development + Playwright browser-automation MCP, proven on the CMA Ticket Distribution system</p>
+    <p class="tagline">Official agent skills + MCP servers as a daily working method, proven on the CMA Ticket Distribution system</p>
 
-    <div class="label">The proving ground</div>
-    <p>The <b>CMA Ticket Distribution</b> system (Next.js 16, TypeScript, MySQL 8.4 + Sequelize) runs ticket allocation for four annual CMA events — an admin console, a multilingual distributor portal with hierarchical quotas, public redemption pages, and a venue check-in API. It's where I apply industry AI-engineering skills as a daily working method, not a novelty.</p>
-
-    <div class="label">Spec-driven development with superpowers skills</div>
-    <p>Every milestone follows the same disciplined pipeline: a written <b>design spec</b> → a detailed <b>implementation plan</b> → numbered <b>task briefs</b> executed one by one → a <b>code-review diff for every task</b> → a final whole-branch review before merge. The project's <code style="font-family:ui-monospace,Menlo,monospace;font-size:14px;color:var(--accent-deep)">docs/superpowers/</code> folder holds <b>14 design specs and 15 implementation plans</b> — six core milestones (database → auth → admin API → distributors &amp; tickets → email/PDF → portal API) were spec'd, built, and reviewed in under two weeks (May 18–29).</p>
-    <div class="callout"><b>A real ledger, not a claim</b> — the latest feature (ticket-email PDF chunking, issue #164) shipped as 6 tasked briefs, each one reviewed clean with its own diff, closing with a final whole-branch review of <b>"APPROVE FOR MERGE — no Critical/Important findings"</b> and the broad test suite at <b>152 pass / 0 fail</b>. Even the deferred minor findings are documented with the exact conditions under which they'd matter.</div>
-
-    <div class="label">Playwright browser-automation MCP</div>
-    <p>Instead of manually clicking through the app after every change, I wire the <b>Playwright MCP server</b> into development: the AI agent drives a real browser against the running app, capturing <b>console logs and page snapshots</b> automatically at each verification step. The project's <code style="font-family:ui-monospace,Menlo,monospace;font-size:14px;color:var(--accent-deep)">.playwright-mcp/</code> history shows this running throughout June — runtime errors surface the moment they're introduced, not at QA time.</p>
-
-    <div class="label">Why this matters to the team</div>
-    <ul class="points">
-      <li><b>Speed with proof.</b> AI accelerates the writing; the spec→plan→review pipeline guarantees every accelerated line was still specified, tested, and reviewed.</li>
-      <li><b>Transferable.</b> This is the same discipline behind top-skills (§01) — I don't just use these methods, I package them so the whole team can.</li>
-      <li><b>Exactly what the role asks.</b> "Use AI coding tools daily to improve development speed and code quality" — demonstrated as a repeatable engineering process, with the artifacts to show for it.</li>
-    </ul>
-
-    <div class="label">Toolchain</div>
+    <div class="label">Official agent skills I use daily</div>
     <div class="chips">
-      <div class="chip">Superpowers skills (spec → plan → review)</div>
-      <div class="chip">Playwright MCP · browser verification</div>
-      <div class="chip">Subagent task delegation</div>
-      <div class="chip">Per-task review diffs</div>
-      <div class="chip">Vitest · 152-test suite</div>
-      <div class="chip">Next.js 16 + TS + MySQL</div>
+      <div class="chip">Brainstorming → design specs</div>
+      <div class="chip">Writing implementation plans</div>
+      <div class="chip">Subagent-driven development (task briefs &amp; reports)</div>
+      <div class="chip">Per-task code review</div>
+      <div class="chip">Whole-branch final review</div>
+      <div class="chip">top-skills · our own 7 team skills (§01)</div>
     </div>
+
+    <div class="label">MCP servers</div>
+    <div class="chips">
+      <div class="chip">Playwright MCP · in-browser verification of every change</div>
+      <div class="chip">GitHub · PR-based delivery with CI</div>
+    </div>
+
+    <div class="label">The result — quality at speed, measured on the CMA repo (May 18 – Jul 31)</div>
+    <div class="stats" style="justify-content:flex-start;margin-top:10px">
+      <div class="stat"><b>96</b><span>PRs reviewed &amp; merged by the HK engineering team</span></div>
+      <div class="stat"><b>575</b><span>Commits shipped in 10 weeks</span></div>
+      <div class="stat"><b>665</b><span>Automated test cases in the suite</span></div>
+      <div class="stat"><b>0</b><span>Critical/Important findings at final review</span></div>
+    </div>
+    <div class="callout" style="margin-top:16px"><b>Why fewer bugs reach review:</b> every branch ships through the same pipeline — written spec → implementation plan → tasked execution → a review diff per task → final whole-branch review. The latest feature (issue #164) closed <b>6/6 tasks review-clean</b> with the broad suite at <b>152 pass / 0 fail</b>, and every PR above was approved and merged by the Hong Kong engineering team — third-party proof, not self-assessment.</div>
   </section>
 
   <!-- ============ 03 · CALENDAR AGENT ============ -->

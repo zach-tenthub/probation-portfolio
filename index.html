@@ -124,11 +124,6 @@
     <div class="eyebrow">3-Month Probation Portfolio · May – July 2026</div>
     <h1>Zachroy Anazfitry<br><span>Full Stack Software Engineer</span></h1>
     <p class="sub">What I built, shipped, and learned in my first three months — and the value I'm ready to deliver as a permanent member of the engineering team.</p>
-    <div class="stats">
-      <div class="stat"><b>2</b><span>Working AI prototype systems delivered</span></div>
-      <div class="stat"><b>7</b><span>Team skills shipped in top-skills</span></div>
-      <div class="stat"><b>1</b><span>Claude architect certification</span></div>
-    </div>
   </header>
 
   <!-- ============ 01 · TOP-SKILLS ============ -->
@@ -167,30 +162,22 @@
     <h2>AI-accelerated delivery — how I actually build</h2>
     <p class="tagline">Official agent skills + MCP servers as a daily working method, proven on the CMA Ticket Distribution system</p>
 
-    <div class="label">Official agent skills I use daily</div>
+    <div class="label">Official agent skills I use daily (installed at user level)</div>
     <div class="chips">
-      <div class="chip">Brainstorming → design specs</div>
-      <div class="chip">Writing implementation plans</div>
-      <div class="chip">Subagent-driven development (task briefs &amp; reports)</div>
-      <div class="chip">Per-task code review</div>
-      <div class="chip">Whole-branch final review</div>
+      <div class="chip">superpowers · spec → plan → task briefs → per-task &amp; whole-branch review</div>
+      <div class="chip">Anthropic official skills · documents &amp; artifacts</div>
+      <div class="chip">Vercel next-skills · official Next.js App Router best practices</div>
+      <div class="chip">AWS agent toolkit · SES, serverless &amp; infra guidance</div>
       <div class="chip">top-skills · our own 7 team skills (§01)</div>
     </div>
 
     <div class="label">MCP servers</div>
     <div class="chips">
       <div class="chip">Playwright MCP · in-browser verification of every change</div>
-      <div class="chip">GitHub · PR-based delivery with CI</div>
+      <div class="chip">GitHub MCP · PR-based delivery with CI</div>
     </div>
 
-    <div class="label">The result — quality at speed, measured on the CMA repo (May 18 – Jul 31)</div>
-    <div class="stats" style="justify-content:flex-start;margin-top:10px">
-      <div class="stat"><b>96</b><span>PRs reviewed &amp; merged by the HK engineering team</span></div>
-      <div class="stat"><b>575</b><span>Commits shipped in 10 weeks</span></div>
-      <div class="stat"><b>665</b><span>Automated test cases in the suite</span></div>
-      <div class="stat"><b>0</b><span>Critical/Important findings at final review</span></div>
-    </div>
-    <div class="callout" style="margin-top:16px"><b>Why fewer bugs reach review:</b> every branch ships through the same pipeline — written spec → implementation plan → tasked execution → a review diff per task → final whole-branch review. The latest feature (issue #164) closed <b>6/6 tasks review-clean</b> with the broad suite at <b>152 pass / 0 fail</b>, and every PR above was approved and merged by the Hong Kong engineering team — third-party proof, not self-assessment.</div>
+    <div class="callout" style="margin-top:16px"><b>What this approach delivers:</b> vendor-maintained skills bake official Next.js and AWS best practices into every line as it's written, so code arrives correct by construction instead of corrected in review. Every branch reaches <b>main</b> already spec'd, task-reviewed, and browser-verified through Playwright MCP — cutting the feature-to-main cycle from days to hours. The payoff lands on the whole team: the HK engineers receive PRs that are already review-clean, so their time goes to approving and shipping, not debugging.</div>
   </section>
 
   <!-- ============ 03 · CALENDAR AGENT ============ -->
@@ -204,15 +191,10 @@
 
     <div class="label">How it's engineered</div>
     <ul class="points grid2">
-      <li><b>One boxed-in AI step.</b> Only the copywriting call is AI; reading Postgres, Google OAuth, event creation, and audit logging are deterministic code.</li>
-      <li><b>Structured output, not prose.</b> A forced tool call returns typed JSON — validated again with Zod before it touches anything.</li>
       <li><b>Guardrails in depth.</b> Anti-hallucination rules in the prompt ("use ONLY provided fields") plus code-level enforcement — bad output can't reach a customer's calendar.</li>
-      <li><b>Tenant-scoped security.</b> Every DB read goes through Postgres Row-Level Security, so lead data can never leak across workspaces.</li>
       <li><b>Right-sized model.</b> Claude Haiku, chosen deliberately — matching model size to task difficulty keeps 10,000 meetings/month at ~$20.</li>
       <li><b>Full observability.</b> Real token counts returned to the user and written to the audit log on every run.</li>
     </ul>
-
-    <div class="callout"><b>Honest engineering:</b> I documented this precisely as a Level-1 <i>AI-assisted action</i> on the agent-maturity ladder — one forced call, no autonomous loop — because that's the simplest, cheapest, safest design for this job. The written walkthrough also maps exactly how to grow it into a true multi-tool agent (calendar reading, follow-up drafting, MCP) when the business needs it.</div>
 
     <div class="label">Demo — full flow, end to end</div>
     <video controls preload="metadata">
@@ -248,7 +230,6 @@
       <li><b>Every claim cited</b>, sources shown to the reviewer as clickable links.</li>
       <li><b>The public site never touches AI</b> — visitors read approved text from our DB; an AI outage can't affect the portal.</li>
       <li><b>Cost capped</b>: ~US$0.06–0.10 per run (measured), max 5 runs per admin per hour.</li>
-      <li><b>Kill switch</b> disables the feature instantly, without a deployment.</li>
       <li><b>Full audit trail</b> of research runs and approvals, per admin account.</li>
     </ul>
 
@@ -272,31 +253,11 @@
     <p class="vid-caption">Validation No. QPY5b6WMVy7TvSdfYl1mPg3d36c · Issued July 29, 2026</p>
   </section>
 
-  <!-- ============ 05 · VALUE MAP ============ -->
-  <section class="card">
-    <div class="kicker"><div class="num">06</div><small>The Case for Confirmation</small></div>
-    <h2>Role requirement → proven in these 3 months</h2>
-    <p class="tagline">Every expectation of the Full Stack Software Engineer role, matched with delivered evidence</p>
-    <table class="map">
-      <tr><th>What the role asks for</th><th>What I delivered</th></tr>
-      <tr><td>Own the full SDLC — analysis, design, build, test, deploy, optimise</td><td><span class="check">✓</span> Both AI systems designed from written specs through development, testing, and browser-verified delivery — independently</td></tr>
-      <tr><td>Production-grade web apps &amp; internal systems (e.g. CRM)</td><td><span class="check">✓</span> LeadAdds CRM built to feature-complete, production-ready</td></tr>
-      <tr><td>React / Next.js with TypeScript</td><td><span class="check">✓</span> LeadAdds front-end and admin console UIs</td></tr>
-      <tr><td>Back-end services &amp; APIs (Node.js)</td><td><span class="check">✓</span> NestJS services, OAuth2 connectors, REST APIs, async processing</td></tr>
-      <tr><td>Database design &amp; integration (PostgreSQL)</td><td><span class="check">✓</span> Multi-tenant Postgres with Row-Level Security and audit logging</td></tr>
-      <tr><td>GitHub as the collaboration platform</td><td><span class="check">✓</span> Plus <b>top-skills</b> — I made the whole team faster on it</td></tr>
-      <tr><td>Use AI coding tools daily</td><td><span class="check">✓</span> Beyond using them — I build with AI at the core and got certified in it</td></tr>
-      <tr><td>Code quality, performance &amp; security ownership</td><td><span class="check">✓</span> Zod validation, RLS tenancy, OWASP skill, cost caps, kill switches, unit + e2e tests</td></tr>
-      <tr><td>Work independently, accountable for delivery</td><td><span class="check">✓</span> Two systems delivered end-to-end during probation, documented and demo-ready</td></tr>
-    </table>
-    <div class="callout"><b>Beyond the job description:</b> the role asks engineers to <i>use</i> AI tools. In three months I've shown I can <i>design and ship AI-powered products</i> — cited research agents, guarded LLM features, cost-observable systems — which is precisely the "next-generation applications with AI at the core" this company exists to build.</div>
-  </section>
-
   <!-- ============ CLOSING ============ -->
   <section class="card closing">
     <h2>My commitment on confirmation</h2>
-    <p class="tagline">Ready to demo both systems live at the review</p>
-    <p style="max-width:600px;margin:10px auto 0">I'm committing to ship <b style="color:#fff">both systems to production within 90 days</b> of confirmation, with success criteria agreed in writing. The probation was about proving capability — the next 90 days are about converting it into revenue-supporting, client-facing product.</p>
+    <p style="max-width:640px;margin:14px auto 0">In three months I delivered two working AI systems, built the LeadAdds CRM to feature-complete, and shipped <b style="color:#fff">top-skills — making the whole team faster, not just myself</b>. I don't just use AI tools: <b style="color:#fff">I build with AI at the core, and I'm certified in it.</b></p>
+    <p style="max-width:640px;margin:14px auto 0">On confirmation, I commit to shipping <b style="color:#fff">both systems to production within 90 days</b> — and to keep carrying our AI-powered products from prototype to reality, until they're what this company is known for.</p>
   </section>
 
   <footer>
